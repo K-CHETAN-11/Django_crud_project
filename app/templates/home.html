@@ -1,0 +1,94 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body {
+            margin: 0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .subDiv {
+            background: white;
+            padding: 30px 40px;
+            border-radius: 12px;
+            width: 350px;
+            box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+        }
+
+        .subDiv h1 {
+            text-align: center;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        #empAddform {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        #empAddform input {
+            padding: 10px 12px;
+            border-radius: 6px;
+            border: 1px solid #ccc;
+            font-size: 14px;
+            outline: none;
+        }
+
+        #empAddform input:focus {
+            border-color: #43cea2;
+            box-shadow: 0 0 5px rgba(67, 206, 162, 0.6);
+        }
+
+        #empAddform p {
+            margin: 0;
+            text-align: center;
+            padding: 10px;
+            border-radius: 6px;
+            background: linear-gradient(135deg, #43cea2, #185a9d);
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+        }
+
+        #empAddform p:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+
+    </style>
+</head>
+
+<body>
+    <div class="mainDiv">
+    <div class="subDiv">
+        <h1>Add Employee</h1>
+        <form action="" id="empAddform">
+            <input type="text" placeholder="Emp name" required id="name">
+            <input type="text" placeholder="Emp age" required id="age">
+            <input type="text" placeholder="Emp email" required id="email">
+            <input type="text" placeholder="Emp dept" required id="dept">
+            <p id="btn">Add Employee</p>
+        </form>
+    </div>
+    <div id="employeesListDiv">
+
+    </div>
+    </div>
+        
+
+    <script src="{% static 'Emp.js' %}"></script>
+</body>
+
+</html>
